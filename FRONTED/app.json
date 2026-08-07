@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "ESPE Smart Parking",
+    "slug": "espe-smart-parking",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "espeparking",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2E7D32"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ec.edu.espe.smartparking"
+    },
+    "android": {
+      "package": "ec.edu.espe.smartparking",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2E7D32"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "37b9fbcc-1f51-49a4-a7aa-32f2cdc70f43"
+      }
+    },
+    "owner": "maseraid"
+  }
+}
